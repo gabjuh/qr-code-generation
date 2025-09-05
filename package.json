@@ -1,0 +1,13 @@
+{
+  "name": "simple-qr-generator",
+  "version": "1.0.0",
+  "description": "Simple QR code generator with number below",
+  "main": "qr-generator.js",
+  "scripts": {
+    "start": "node qr-generator.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.3",
+    "sharp": "^0.33.0"
+  }
+}
